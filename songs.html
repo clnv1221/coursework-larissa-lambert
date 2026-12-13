@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Songs | Larissa Lambert</title>
-    <link rel="stylesheet" href="style.css?v=3ddfc19">
-    <script src="songs.js" defer></script>
+    <link rel="stylesheet" href="style.css?v=songs-catalog-1">
+    <script src="songs.js?v=songs-catalog-1" defer></script>
 </head>
 
 <body>
@@ -38,31 +38,261 @@
                         <option value="all">All songs</option>
                         <option value="original">Originals</option>
                         <option value="cover">Covers</option>
+                        <option value="collaboration">Collaborations</option>
+                        <option value="version">Acoustic, remix and other versions</option>
                     </select>
                 </div>
             </div>
         </header>
-        <p id="song-count" role="status" aria-live="polite">3 songs available</p>
-        <ul id="song-list" class="song-grid">
-            <li class="song-card" data-title="Weak" data-type="cover">
-                <img src="assets/covers/weak.jpg" alt="Weak single cover" width="600" height="600">
-                <h2>Weak</h2>
-                <p class="song-meta">Cover · 2021</p>
-                <a href="https://music.apple.com/us/album/weak/1746608315?i=1746608318">Listen on Apple Music</a>
-            </li>
-            <li class="song-card" data-title="My All" data-type="cover">
-                <img src="assets/covers/my-all.jpg" alt="My All single cover" width="600" height="600">
-                <h2>My All</h2>
-                <p class="song-meta">Cover · 2021</p>
-                <a href="https://music.apple.com/us/album/my-all/1598656875?i=1598656879">Listen on Apple Music</a>
-            </li>
-            <li class="song-card" data-title="80/20 Rule" data-type="original">
-                <img src="assets/covers/80-20-rule.jpg" alt="80/20 Rule single cover" width="600" height="600">
-                <h2>80/20 Rule</h2>
-                <p class="song-meta">Original · 2020</p>
-                <a href="https://music.apple.com/us/album/80-20-rule/1588809046?i=1588809055">Listen on Apple Music</a>
-            </li>
-        </ul>
+        <p id="song-count" role="status" aria-live="polite">58 tracks available</p>
+        <div id="song-list" class="song-catalog">
+            <section class="song-release" aria-labelledby="yearning-tracks">
+                <header class="song-release-header">
+                    <img src="assets/covers/yearning.jpg" alt="" width="56" height="56" loading="lazy">
+                    <h2 id="yearning-tracks">Yearning <span>· 2026</span></h2>
+                    <a href="https://music.apple.com/us/album/yearning/6769654035">Open release on Apple Music</a>
+                </header>
+                <ul class="song-track-list">
+                    <li class="song-track" data-title="Jaded (Intro)" data-type="original">
+                        <div><strong>Jaded (Intro)</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Say It's Mine" data-type="original">
+                        <div><strong>Say It's Mine</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Tunnel Vision" data-type="original">
+                        <div><strong>Tunnel Vision</strong></div>
+                    </li>
+                    <li class="song-track" data-title="So Close" data-type="original">
+                        <div><strong>So Close</strong></div>
+                    </li>
+                    <li class="song-track" data-title="I Love You Out Loud" data-type="original">
+                        <div><strong>I Love You Out Loud</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Yearning" data-type="original">
+                        <div><strong>Yearning</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Blood On The Strings" data-type="original">
+                        <div><strong>Blood On The Strings</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Mmm" data-type="original">
+                        <div><strong>Mmm</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Hard" data-type="original">
+                        <div><strong>Hard</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Damaged Goods" data-type="original">
+                        <div><strong>Damaged Goods</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Do It To Me" data-type="original">
+                        <div><strong>Do It To Me</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Body" data-type="original">
+                        <div><strong>Body</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Only 4 U" data-type="original">
+                        <div><strong>Only 4 U</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Free World" data-type="original">
+                        <div><strong>Free World</strong></div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="song-release" aria-labelledby="chronosick-tracks">
+                <header class="song-release-header">
+                    <img src="assets/covers/chronosick.jpg" alt="" width="56" height="56" loading="lazy">
+                    <h2 id="chronosick-tracks">Chronosick (Deluxe) <span>· 2025</span></h2>
+                    <a href="https://music.apple.com/us/album/chronosick-deluxe/1850754527">Open release on Apple Music</a>
+                </header>
+                <ul class="song-track-list">
+                    <li class="song-track" data-title="Hurts Anymore" data-type="original">
+                        <div><strong>Hurts Anymore</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Blue Collar Baby" data-type="original">
+                        <div><strong>Blue Collar Baby</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Blame It On Me" data-type="original">
+                        <div><strong>Blame It On Me</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Cardio" data-type="original">
+                        <div><strong>Cardio</strong></div>
+                    </li>
+                    <li class="song-track" data-title="You're Still Mine" data-type="original">
+                        <div><strong>You're Still Mine</strong></div>
+                    </li>
+                    <li class="song-track" data-title="9 to 5" data-type="original">
+                        <div><strong>9 to 5</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Mad At Me" data-type="original">
+                        <div><strong>Mad At Me</strong></div>
+                    </li>
+                    <li class="song-track" data-title="9 to 5 (Acoustic)" data-type="version">
+                        <div><strong>9 to 5 (Acoustic)</strong><p>Acoustic version</p></div>
+                    </li>
+                    <li class="song-track" data-title="Blame It On Me (Acoustic)" data-type="version">
+                        <div><strong>Blame It On Me (Acoustic)</strong><p>Acoustic version</p></div>
+                    </li>
+                    <li class="song-track" data-title="Cardio (Acoustic)" data-type="version">
+                        <div><strong>Cardio (Acoustic)</strong><p>Acoustic version</p></div>
+                    </li>
+                    <li class="song-track" data-title="Hurts Anymore (Acoustic)" data-type="version">
+                        <div><strong>Hurts Anymore (Acoustic)</strong><p>Acoustic version</p></div>
+                    </li>
+                    <li class="song-track" data-title="You're Still Mine (Acoustic)" data-type="version">
+                        <div><strong>You're Still Mine (Acoustic)</strong><p>Acoustic version</p></div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="song-release" aria-labelledby="ily-tracks">
+                <header class="song-release-header">
+                    <h2 id="ily-tracks">I Love You And Its Getting Worse <span>· 2023</span></h2>
+                    <a href="https://music.apple.com/us/album/i-love-you-and-its-getting-worse/1686884762">Open release on Apple Music</a>
+                </header>
+                <ul class="song-track-list">
+                    <li class="song-track" data-title="For Me" data-type="original">
+                        <div><strong>For Me</strong></div>
+                    </li>
+                    <li class="song-track" data-title="I Got You" data-type="original">
+                        <div><strong>I Got You</strong></div>
+                    </li>
+                    <li class="song-track" data-title="I Hate A Liar" data-type="original">
+                        <div><strong>I Hate A Liar</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Heartbreaker" data-type="original collaboration">
+                        <div><strong>Heartbreaker</strong><p>with Jeremih</p></div>
+                    </li>
+                    <li class="song-track" data-title="Girl From Venus" data-type="original">
+                        <div><strong>Girl From Venus</strong></div>
+                    </li>
+                    <li class="song-track" data-title="How You Feel" data-type="original">
+                        <div><strong>How You Feel</strong></div>
+                    </li>
+                    <li class="song-track" data-title="Make Me Better" data-type="original collaboration">
+                        <div><strong>Make Me Better</strong><p>with Alpha P</p></div>
+                    </li>
+                    <li class="song-track" data-title="My All" data-type="cover">
+                        <img src="assets/covers/my-all.jpg" alt="" width="48" height="48" loading="lazy">
+                        <div><strong>My All</strong><p>Mariah Carey cover</p></div>
+                        <a href="https://music.apple.com/us/album/my-all/1598656875?i=1598656879" aria-label="Apple Music — My All">Apple Music</a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="song-release" aria-labelledby="single-tracks">
+                <header class="song-release-header">
+                    <h2 id="single-tracks">Singles, collaborations and other versions</h2>
+                </header>
+                <ul class="song-track-list">
+                    <li class="song-track" data-title="Hating On Me" data-type="collaboration">
+                        <div><strong>Hating On Me</strong><p>with Offset · 2026</p></div>
+                        <a href="https://music.apple.com/us/album/hating-on-me-single/6833648006" aria-label="Apple Music — Hating On Me">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Cardio (Remix)" data-type="collaboration version">
+                        <div><strong>Cardio (Remix)</strong><p>with Kennyon Brown and Donell Lewis · 2025</p></div>
+                        <a href="https://music.apple.com/us/album/cardio-remix-single/1800573092" aria-label="Apple Music — Cardio (Remix)">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Rescue Me" data-type="collaboration">
+                        <div><strong>Rescue Me</strong><p>with Pardyalone · 2024</p></div>
+                        <a href="https://www.youtube.com/watch?v=1fYBivRiTvQ" aria-label="Watch on YouTube — Rescue Me">Watch on YouTube</a>
+                    </li>
+                    <li class="song-track" data-title="Ride It" data-type="collaboration">
+                        <div><strong>Ride It</strong><p>with Jay Sean · 2023</p></div>
+                        <a href="https://music.apple.com/us/song/1713144370" aria-label="Apple Music — Ride It">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Tell Me How" data-type="collaboration">
+                        <div><strong>Tell Me How</strong><p>with Hp Boyz · 2023</p></div>
+                        <a href="https://music.apple.com/us/song/1677450486" aria-label="Apple Music — Tell Me How">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Good Time" data-type="original">
+                        <div><strong>Good Time</strong><p>Single · 2022</p></div>
+                        <a href="https://music.apple.com/us/song/1656735365" aria-label="Apple Music — Good Time">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Good Time (Acoustic)" data-type="version">
+                        <div><strong>Good Time (Acoustic)</strong><p>Acoustic version · 2022</p></div>
+                        <a href="https://music.apple.com/us/album/good-time-single/1656734954" aria-label="View single — Good Time (Acoustic)">View single</a>
+                    </li>
+                    <li class="song-track" data-title="Pearl" data-type="original">
+                        <div><strong>Pearl</strong><p>Single · 2022</p></div>
+                        <a href="https://music.apple.com/us/album/pearl-single/1609525062" aria-label="Apple Music — Pearl">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Come Over" data-type="collaboration">
+                        <div><strong>Come Over</strong><p>with Open Till L8 · 2022</p></div>
+                        <a href="https://music.apple.com/us/album/come-over-single/1628853937" aria-label="Apple Music — Come Over">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Come Over, Pt. 2" data-type="collaboration">
+                        <div><strong>Come Over, Pt. 2</strong><p>with Open Till L8 and SAHXL · 2022</p></div>
+                        <a href="https://music.apple.com/us/album/come-over-pt-2/1645517500?i=1645517771" aria-label="Apple Music — Come Over, Pt. 2">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Come Over (Slowed + Reverb)" data-type="collaboration version">
+                        <div><strong>Come Over (Slowed + Reverb)</strong><p>with Open Till L8 · 2022</p></div>
+                        <a href="https://www.beatport.com/release/come-over-capsule/3873473" aria-label="View release — Come Over (Slowed + Reverb)">View release</a>
+                    </li>
+                    <li class="song-track" data-title="Cold Nights" data-type="collaboration">
+                        <div><strong>Cold Nights</strong><p>with Pacific Heights and Stan Walker · 2022</p></div>
+                        <a href="https://music.apple.com/us/song/1630312826" aria-label="Apple Music — Cold Nights">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Cold Nights (Sly Chaos Remix)" data-type="collaboration version">
+                        <div><strong>Cold Nights (Sly Chaos Remix)</strong><p>with Pacific Heights and Stan Walker · 2022</p></div>
+                        <a href="https://music.apple.com/us/album/cold-nights-feat-stan-walker-larissa-lambert-sly-chaos/1638726785" aria-label="Apple Music — Cold Nights (Sly Chaos Remix)">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="wyd?" data-type="original">
+                        <div><strong>wyd?</strong><p>Single · 2021</p></div>
+                        <a href="https://music.apple.com/us/album/wyd-single/1593932056" aria-label="Apple Music — wyd?">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Weak" data-type="cover">
+                        <img src="assets/covers/weak.jpg" alt="" width="48" height="48" loading="lazy">
+                        <div><strong>Weak</strong><p>SWV cover · 2021</p></div>
+                        <a href="https://music.apple.com/us/album/weak/1746608315?i=1746608318" aria-label="Apple Music — Weak">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Weak (Sped Up)" data-type="cover version">
+                        <div><strong>Weak (Sped Up)</strong><p>Sped-up version</p></div>
+                        <a href="https://music.apple.com/us/song/1746608324" aria-label="Apple Music — Weak (Sped Up)">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="80/20 Rule" data-type="original">
+                        <img src="assets/covers/80-20-rule.jpg" alt="" width="48" height="48" loading="lazy">
+                        <div><strong>80/20 Rule</strong><p>Single · 2020</p></div>
+                        <a href="https://music.apple.com/us/album/80-20-rule/1588809046?i=1588809055" aria-label="Apple Music — 80/20 Rule">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="All I Need (Interlude)" data-type="original">
+                        <div><strong>All I Need (Interlude)</strong><p>2018</p></div>
+                        <a href="https://www.youtube.com/watch?v=8lZUcaKpc5U" aria-label="Watch on YouTube — All I Need (Interlude)">Watch on YouTube</a>
+                    </li>
+                    <li class="song-track" data-title="Hip Hop Is What Made Me" data-type="collaboration">
+                        <div><strong>Hip Hop Is What Made Me</strong><p>with Def Manic and DJ ACE NYC</p></div>
+                        <a href="https://music.apple.com/us/album/hip-hop-is-what-made-me-feat-dj-ace-nyc-larissa-lambert-single/1000229633" aria-label="Apple Music — Hip Hop Is What Made Me">Apple Music</a>
+                    </li>
+                    <li class="song-track" data-title="Last Christmas" data-type="cover collaboration">
+                        <div><strong>Last Christmas</strong><p>with Open Till L8</p></div>
+                        <a href="https://chartex.com/song/open-till-l8-and-larissa-lambert-last-christmas-1414535" aria-label="View credits — Last Christmas">View credits</a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="song-release" aria-labelledby="youtube-covers">
+                <header class="song-release-header">
+                    <h2 id="youtube-covers">Selected YouTube covers</h2>
+                </header>
+                <ul class="song-track-list">
+                    <li class="song-track" data-title="Blue Jeans" data-type="cover">
+                        <div><strong>Blue Jeans</strong><p>GANGGA cover</p></div>
+                        <a href="https://www.youtube.com/watch?v=iicFk6hcCew" aria-label="Watch on YouTube — Blue Jeans">Watch on YouTube</a>
+                    </li>
+                    <li class="song-track" data-title="Halo" data-type="cover">
+                        <div><strong>Halo</strong><p>Beyoncé cover</p></div>
+                        <a href="https://www.youtube.com/watch?v=cZBckQJYeso" aria-label="Watch on YouTube — Halo">Watch on YouTube</a>
+                    </li>
+                    <li class="song-track" data-title="Trip x Boo'd Up x Suga Suga" data-type="cover">
+                        <div><strong>Trip x Boo'd Up x Suga Suga</strong><p>Ella Mai and Baby Bash mashup</p></div>
+                        <a href="https://www.youtube.com/watch?v=8cK2cdtmKhk" aria-label="Watch on YouTube — Trip x Boo'd Up x Suga Suga">Watch on YouTube</a>
+                    </li>
+                    <li class="song-track" data-title="All Of Me" data-type="cover">
+                        <div><strong>All Of Me</strong><p>John Legend cover</p></div>
+                        <a href="https://www.youtube.com/watch?v=-WKwopoMm-k" aria-label="Watch on YouTube — All Of Me">Watch on YouTube</a>
+                    </li>
+                </ul>
+            </section>
+        </div>
         <p id="song-empty" hidden>No songs found. Change the title or select All songs.</p>
         <noscript><p>Enable JavaScript to search and filter. All songs are listed above.</p></noscript>
     </main>

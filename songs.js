@@ -1,25 +1,33 @@
 const searchInput = document.getElementById('song-search');
 const typeFilter = document.getElementById('song-type');
-const songItems = document.querySelectorAll('#song-list li');
+const releases = document.querySelectorAll('#song-list .song-release');
 const resultCount = document.getElementById('song-count');
 const emptyMessage = document.getElementById('song-empty');
 
+function normalizeTitle(value) {
+    return value.toLowerCase().replace(/[’']/g, '').trim();
+}
+
 function filterSongs() {
-    const query = searchInput.value.trim().toLowerCase();
+    const query = normalizeTitle(searchInput.value);
     const selectedType = typeFilter.value;
     let visibleCount = 0;
 
-    songItems.forEach((song) => {
-        const matchesTitle = song.dataset.title.toLowerCase().includes(query);
-        const matchesType = selectedType === 'all' || song.dataset.type === selectedType;
-        const matches = matchesTitle && matchesType;
-        song.hidden = !matches;
-        if (matches) {
-            visibleCount += 1;
-        }
+    releases.forEach((release) => {
+        let releaseCount = 0;
+
+        release.querySelectorAll('.song-track').forEach((song) => {
+            const matchesTitle = normalizeTitle(song.dataset.title).includes(query);
+            const matchesType = selectedType === 'all' || song.dataset.type.split(' ').includes(selectedType);
+            song.hidden = !(matchesTitle && matchesType);
+            releaseCount += Number(!song.hidden);
+        });
+
+        release.hidden = releaseCount === 0;
+        visibleCount += releaseCount;
     });
 
-    resultCount.textContent = `${visibleCount} ${visibleCount === 1 ? 'song' : 'songs'} found`;
+    resultCount.textContent = visibleCount + (visibleCount === 1 ? ' track found' : ' tracks found');
     emptyMessage.hidden = visibleCount !== 0;
 }
 
