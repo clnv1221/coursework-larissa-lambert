@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Songs | Larissa Lambert</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="songs.js" defer></script>
+</head>
+
+<body>
+    <nav class="glass-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <div class="nav-links">
+            <a href="music.html">Music</a>
+            <a href="songs.html" aria-current="page">Songs</a>
+            <a href="videos.html">Videos</a>
+            <a href="live.html">Live</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="news.html">News</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="sources.html">Sources</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+    <main class="songs-page">
+        <header class="songs-header">
+            <h1>Songs</h1>
+            <div class="song-controls">
+                <div class="song-field">
+                    <label for="song-search">Search songs</label>
+                    <input type="search" id="song-search" placeholder="Enter a song title" aria-controls="song-list">
+                </div>
+                <div class="song-field">
+                    <label for="song-type">Type</label>
+                    <select id="song-type" aria-controls="song-list">
+                        <option value="all">All songs</option>
+                        <option value="original">Originals</option>
+                        <option value="cover">Covers</option>
+                    </select>
+                </div>
+            </div>
+        </header>
+        <p id="song-count" role="status" aria-live="polite">3 songs available</p>
+        <ul id="song-list" class="song-grid">
+            <li class="song-card" data-title="Weak" data-type="cover">
+                <img src="assets/covers/weak.jpg" alt="Weak single cover" width="600" height="600">
+                <h2>Weak</h2>
+                <p class="song-meta">Cover · 2021</p>
+                <a href="https://music.apple.com/us/album/weak/1746608315?i=1746608318">Listen on Apple Music</a>
+            </li>
+            <li class="song-card" data-title="My All" data-type="cover">
+                <img src="assets/covers/my-all.jpg" alt="My All single cover" width="600" height="600">
+                <h2>My All</h2>
+                <p class="song-meta">Cover · 2021</p>
+                <a href="https://music.apple.com/us/album/my-all/1598656875?i=1598656879">Listen on Apple Music</a>
+            </li>
+            <li class="song-card" data-title="80/20 Rule" data-type="original">
+                <img src="assets/covers/80-20-rule.jpg" alt="80/20 Rule single cover" width="600" height="600">
+                <h2>80/20 Rule</h2>
+                <p class="song-meta">Original · 2020</p>
+                <a href="https://music.apple.com/us/album/80-20-rule/1588809046?i=1588809055">Listen on Apple Music</a>
+            </li>
+        </ul>
+        <p id="song-empty" hidden>No songs found. Change the title or select All songs.</p>
+        <noscript><p>Enable JavaScript to search and filter. All songs are listed above.</p></noscript>
+    </main>
+</body>
+
+</html>

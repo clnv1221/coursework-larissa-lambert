@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videos | Larissa Lambert</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="videos.js" defer></script>
+</head>
+
+<body>
+    <nav class="glass-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <div class="nav-links">
+            <a href="music.html">Music</a>
+            <a href="songs.html">Songs</a>
+            <a href="videos.html" aria-current="page">Videos</a>
+            <a href="live.html">Live</a>
+            <a href="timeline.html">Timeline</a>
+            <a href="news.html">News</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="sources.html">Sources</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+    <main class="videos-page">
+        <h1>Videos</h1>
+        <div class="videos-layout">
+            <section class="video-stage" aria-labelledby="video-title">
+                <iframe id="video-player" data-video="0YpigQdBxv4" src="https://www.youtube-nocookie.com/embed/0YpigQdBxv4" title="Blood On The Strings by Larissa Lambert" width="960" height="540" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+                <h2 id="video-title" aria-live="polite">Blood On The Strings</h2>
+                <a id="video-link" href="https://www.youtube.com/watch?v=0YpigQdBxv4">Watch on YouTube</a>
+            </section>
+            <section class="video-list" aria-labelledby="video-list-title">
+                <h2 id="video-list-title">Choose a video</h2>
+                <ul class="video-choices">
+                    <li>
+                        <a class="video-choice" href="https://www.youtube.com/watch?v=0YpigQdBxv4" data-video="0YpigQdBxv4" data-title="Blood On The Strings" aria-current="true">
+                            <span>Blood On The Strings</span>
+                            <span class="video-kind">Official music video</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="video-choice" href="https://www.youtube.com/watch?v=qrIw-jRg1jk" data-video="qrIw-jRg1jk" data-title="80/20 Rule">
+                            <span>80/20 Rule</span>
+                            <span class="video-kind">Official lyric video</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="video-choice" href="https://www.youtube.com/watch?v=Cz__09kv07s" data-video="Cz__09kv07s" data-title="Weak">
+                            <span>Weak</span>
+                            <span class="video-kind">SWV cover</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>
