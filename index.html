@@ -4,29 +4,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Larissa Lambert</title>
+    <title>Larissa Lambert | Music &amp; Videos</title>
     <link rel="stylesheet" href="style.css">
+    <script src="home.js" defer></script>
 </head>
 
-<body>
-    <nav class="glass-nav" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Home</a>
+<body class="home">
+    <header class="home-nav">
+        <nav class="glass-nav" aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+    
+            <div class="nav-links">
+                <a href="music.html">Music</a>
+                <a href="songs.html">Songs</a>
+                <a href="videos.html">Videos</a>
+                <a href="live.html">Live</a>
+                <a href="timeline.html">Timeline</a>
+                <a href="news.html">News</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="sources.html">Sources</a>
+                <a href="about.html">About</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" aria-labelledby="artist-name">
+            <img class="hero-image" src="assets/blood-on-the-strings.jpg" alt="" fetchpriority="high">
+            <div class="hero-content">
+                <h1 id="artist-name">Larissa Lambert</h1>
+                <div class="home-actions">
+                    <a class="home-pill home-pill-primary" href="songs.html">Explore Songs</a>
+                    <a class="home-pill" id="watch-mv" href="https://www.youtube.com/watch?v=0YpigQdBxv4">
+                        <span aria-hidden="true">&#9654;</span> Watch &ldquo;Blood On The Strings&rdquo;
+                    </a>
+                </div>
+            </div>
+            <a class="hero-credit" href="https://www.youtube.com/watch?v=0YpigQdBxv4">Blood On The Strings &middot; Official music video</a>
+        </section>
 
-        <div class="nav-links">
-            <a href="music.html">Music</a>
-            <a href="songs.html">Songs</a>
-            <a href="videos.html">Videos</a>
-            <a href="live.html">Live</a>
-            <a href="timeline.html">Timeline</a>
-            <a href="news.html">News</a>
-            <a href="gallery.html">Gallery</a>
-            <a href="sources.html">Sources</a>
-            <a href="about.html">About</a>
-        </div>
-    </nav>
-    <main class="hero">
-        <h1>Larissa Lambert</h1>
+        <section class="home-shell home-feature" aria-labelledby="featured">
+            <img src="assets/covers/yearning.jpg" alt="Yearning album artwork" width="700" height="700" loading="lazy">
+            <div>
+                <p class="home-kicker">Featured release</p>
+                <h2 id="featured">Yearning</h2>
+                <p class="home-lede">Larissa Lambert&rsquo;s 2026 R&amp;B album features &ldquo;Blood On The Strings&rdquo; and &ldquo;I Love You Out Loud.&rdquo;</p>
+                <div class="home-actions">
+                    <a class="home-pill home-pill-primary" href="https://music.apple.com/us/album/yearning/6769654035">Listen on Apple Music</a>
+                    <a class="home-pill" href="music.html">More music</a>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <footer class="home-footer">
+        <div class="home-shell home-footer-inner">
+            <p>Larissa Lambert &middot; Unofficial fan project</p>
+            <div class="home-footer-links">
+                <a href="https://music.apple.com/us/artist/larissa-lambert/596604269">Apple Music</a>
+                <a href="https://www.youtube.com/@larissalambert">YouTube</a>
+                <a href="https://larissalambert.com/">Official site</a>
+            </div>
+        </div>
+    </footer>
+
+    <dialog class="home-dialog" id="home-mv-dialog" aria-labelledby="home-mv-title">
+        <div class="home-dialog-header">
+            <h2 id="home-mv-title">Blood On The Strings</h2>
+            <form method="dialog"><button class="home-pill" type="submit" autofocus>Close</button></form>
+        </div>
+        <iframe id="home-mv-player" title="Blood On The Strings — Official music video" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <a class="home-dialog-link" href="https://www.youtube.com/watch?v=0YpigQdBxv4" target="_blank" rel="noopener">Open on YouTube</a>
+    </dialog>
 </body>
 
 </html>
