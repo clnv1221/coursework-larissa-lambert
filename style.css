@@ -1110,26 +1110,41 @@ body:has(#photo-dialog[open]) {
 }
 
 
-.music-intro {
+.album-intro {
     color: #d5c8df;
     margin: 16px 0 30px;
 }
 
-.music-listen {
-    display: inline-block;
-    margin-top: 12px;
-    padding: 10px 16px;
-    color: #fff;
-    background: #fff1ff1a;
-    border: 1px solid #a994b5;
-    border-radius: 999px;
-    line-height: 1.4;
+.song-card .album-card-link {
+    display: block;
+    color: inherit;
     text-decoration: none;
 }
 
-.music-listen:hover,
-.music-listen:focus-visible {
-    background: #fff1ff33;
+.album-card-link img {
+    background: #281e35;
+}
+
+.album-card-action {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-top: 8px;
+    color: #f5c3e0;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.album-card-link:hover .album-card-action {
+    color: #fff;
+}
+
+.song-release-header h2[id] {
+    scroll-margin-top: 24px;
+}
+
+.song-release-header h2:target {
+    color: #ffd0dc;
 }
 
 .song-catalog {

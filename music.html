@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Music | Larissa Lambert</title>
-    <link rel="stylesheet" href="style.css?v=3ddfc19">
+    <title>Album | Larissa Lambert</title>
+    <link rel="stylesheet" href="style.css?v=album-1">
 </head>
 
 <body>
@@ -13,7 +13,7 @@
         <a href="index.html">Home</a>
 
         <div class="nav-links">
-            <a href="music.html" aria-current="page">Music</a>
+            <a href="music.html" aria-current="page">Album</a>
             <a href="songs.html">Songs</a>
             <a href="videos.html">Videos</a>
             <a href="live.html">Live</a>
@@ -26,21 +26,33 @@
     </nav>
     <main class="songs-page">
         <header class="songs-header">
-            <h1>Music</h1>
+            <h1>Album</h1>
         </header>
-        <p class="music-intro">Explore Larissa Lambert’s album releases.</p>
+        <p class="album-intro">Choose an album to view its track list.</p>
         <ul class="song-grid">
             <li class="song-card">
-                <img src="assets/covers/yearning.jpg" alt="Yearning album cover" width="700" height="700">
-                <h2>Yearning</h2>
-                <p><time datetime="2026-09-18">18 September 2026</time> &middot; 14 tracks</p>
-                <a class="music-listen" href="https://music.apple.com/us/album/yearning/6769654035">Listen to Yearning on Apple Music</a>
+                <a class="album-card-link" href="songs.html#yearning-tracks">
+                    <img src="assets/covers/yearning.jpg" width="640" height="640" alt="">
+                    <h2>Yearning</h2>
+                    <p class="song-meta"><time datetime="2026-09-18">18 September 2026</time> &middot; 14 tracks</p>
+                    <span class="album-card-action">View tracks</span>
+                </a>
             </li>
             <li class="song-card">
-                <img src="assets/covers/chronosick.jpg" alt="Chronosick album cover" width="700" height="700">
-                <h2>Chronosick</h2>
-                <p><time datetime="2025-09-19">19 September 2025</time> &middot; 7 tracks</p>
-                <a class="music-listen" href="https://music.apple.com/us/album/chronosick/1831353586">Listen to Chronosick on Apple Music</a>
+                <a class="album-card-link" href="songs.html#chronosick-tracks">
+                    <img src="assets/covers/chronosick.jpg" width="640" height="640" alt="">
+                    <h2>Chronosick (Deluxe)</h2>
+                    <p class="song-meta"><time datetime="2025-11-04">4 November 2025</time> &middot; 12 tracks</p>
+                    <span class="album-card-action">View tracks</span>
+                </a>
+            </li>
+            <li class="song-card">
+                <a class="album-card-link" href="songs.html#ily-tracks">
+                    <img src="https://i.scdn.co/image/ab67616d0000b27310db3d186880cc56736044ce" width="640" height="640" alt="">
+                    <h2>I Love You And Its Getting Worse</h2>
+                    <p class="song-meta"><time datetime="2023-05-12">12 May 2023</time> &middot; 8 tracks</p>
+                    <span class="album-card-action">View tracks</span>
+                </a>
             </li>
         </ul>
     </main>
