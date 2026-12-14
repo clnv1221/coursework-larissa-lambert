@@ -1,6 +1,7 @@
 const searchInput = document.getElementById('song-search');
 const typeFilter = document.getElementById('song-type');
-const releases = document.querySelectorAll('#song-list .song-release');
+const releases = document.querySelectorAll('#song-list .song-release:not([data-release-edition])');
+const editions = document.querySelectorAll('#song-list [data-release-edition]');
 const resultCount = document.getElementById('song-count');
 const emptyMessage = document.getElementById('song-empty');
 
@@ -11,6 +12,10 @@ function normalizeTitle(value) {
 function filterSongs() {
     const query = normalizeTitle(searchInput.value);
     const selectedType = typeFilter.value;
+    const filtering = query !== '' || selectedType !== 'all';
+    editions.forEach((edition) => {
+        edition.hidden = filtering;
+    });
     let visibleCount = 0;
 
     releases.forEach((release) => {
